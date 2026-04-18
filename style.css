@@ -1,0 +1,37 @@
+/* Premium Counter Styles */
+:root {
+      --primary-color: #F0B429;
+      --bg-color: #ffffff;
+      --text-color: #333333;
+}
+body {
+      font-family: 'Outfit', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+}
+.app-container {
+      text-align: center;
+}
+.counter-value {
+      font-size: 8rem;
+      font-weight: 700;
+      margin: 2rem 0;
+}
+.btn {
+      padding: 1rem 2rem;
+      font-size: 1.5rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background-color: var(--primary-color);
+      margin: 0.5rem;
+}
+.btn.reset {
+      background-color: #eeeeee;
+      font-size: 1rem;
+}
